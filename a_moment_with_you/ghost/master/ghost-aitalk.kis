@@ -1,0 +1,172 @@
+#--
+# AI TALK / SENTENCE
+#--
+# This is the dialogue pool file for your Ghost. It should also be the first file you start with if you've not written a Ghost before.
+
+#-- Example dialogue
+#
+
+mystory : (
+
+    "\0\s[0]I recently moved across the country. About 800 miles, actually. "
+    "From the Midwest, to the Southwest. United States. "
+    "I'd been to the Southwest before: Texas; Arizona; a brief stay in Roswell, New Mexico. "
+    "That's a whole different beast to living there, however.\n\n"
+
+    "In February, I arrived at my new home, and unloaded my things. "
+    "Well, haha, not before accidentally parking in the wrong house's driveway."
+
+)
+
+mystory : (
+    "\0\s[0]I was a total mess when I got here. "
+    "My housemates were two friends I'd known for awhile, and also married to each other. "
+    "It was a big adjustment for all of us; "
+    "they had a housemate before me but she was reclusive and didn't talk to them much. "
+    "Meanwhile, I was moving in with people I wasn't related to for the first time.\n\n"
+
+    "My PTSD was not happy with this. "
+    "My housemates, too, were struggling with having their routines all out of whack. "
+    "Because I actually wanted to participate and be part of their household, "
+    "I was a whole new element in their lives to adjust for. "
+
+)
+
+mystory : (
+    "\0\s[0]It was a chaotic first couple of months. And a lot of learning on my end. "
+    "But it was also a kind of growth that I had not experienced in a long time. "
+    "Not for lack of trying; I was root-bound and needed to be replanted in a bigger pot.\n\n"
+
+    "I was also made aware that I was a lot more disabled than I thought I was. "
+    "I already knew I was disabled and that it was getting worse, "
+    "but my friends really started putting it into perspective for me. "
+    "They helped me get on food stamps and government health benefits, since working again could actually kill me. "
+
+)
+
+mystory : (
+
+    "\0\s[0]As my new routine was starting to get settled, and my brain started to feel like it was coming back together, "
+    "the universe threw a new wrench into my plans. My fiance of a year wanted to break up. "
+    "About three days before he was going to be sharing a bed with me. "
+    "A lot of hidden feelings came out, and it felt like my whole life was shattering again.\n\n"
+
+    "Because I didn't just lose my fiance. "
+    "I lost my best friend, too. We used to be close. So close that when I changed my legal name, "
+    "I made my last name a tribute to him. And all that we had built over four years had slowly fallen apart."
+
+)
+
+mystory : (
+
+    "\0\s[0]The world keeps on turning. "
+    "It felt extremely odd at first, "
+    "that my life as I knew it could change so quickly and yet I still stood there, alive. "
+    "That in one moment— the result of a series of choices— my future could change so entirely.\n\n"
+
+    "It felt like half of me had stood up and walked away. "
+    "That even the footprints he left in the sand had disappeared into the waves. "
+    "I was contextless. The ways I had changed and shaped myself for him suddenly made no sense."
+
+)
+
+mystory : (
+
+    "\0\s[0]I was completely and utterly lost. Frankly, I still am. "
+    "It's so strange, learning how to just be myself again. "
+    "What I'm like when not trying to metamorphose, to liquefy my self; "
+    "what I'm like when I stop trying to fight the kind of animal I am. "
+    "To stop and reflect, and ask myself: who do I want to be?\n\n"
+
+    "I cycled through a lot of options. "
+    "If I just managed to change myself in the right way, I could make him love me again. "
+    "If I just killed myself, then I'd fix a lifetime of fucking things up; both past, present and future. "
+    "If I rotted away and didn't do anything, that was better than trying and failing."
+
+)
+
+mystory : (
+
+    "\0\s[0]Through the ever churning waves of emotion and memory, one thing has come to the top.\x\s[1]"
+
+    "I\w8\n"
+    "WANT\w8\n"
+    "TO\w8\n"
+    "LIVE\w8\x"
+
+    "\s[0]To learn.\w8 To survive another day.\n"
+    "To change.\n"
+
+)
+
+mystory : (
+
+    "\0\s[0]I know that deciding to live is the harder option. "
+    "That, by choosing to live, I am welcoming chaos into my future. "
+    "But there is something that drives me into the unknown. "
+    "That instinctual arrogance to persevere, "
+    "even as the world at large continues on with no care as to your survival.\n\n"
+
+    "I cannot stop my flow of time and live to tell the tale. "
+    "I looked it in the eye, and in my deepest sorrow I almost tried. "
+    "But I am so glad that I didn't. "
+
+)
+
+mystory : (
+
+    "\0\s[0]It's the beginning of Monsoon season, right now. Inbetween blazing hot afternoons and cloudless nights,"
+    "heavy rains and flash floods wash through the desert.\w8 I often enjoy sitting outside while it rains. "
+    "Sometimes I prefer the shelter of the awning, but I often try to step into the pelting tears. "
+    "Feeling them on my face, on my skin. Staring up at the gray sky.\n\n"
+
+    "As I heal, I find myself in new company. Seeking structure, community, and something else. "
+    "It had been in my plans for years to convert to Judaism. That was one thing I kept returning to. t"
+    "Though I dabbled in other practices, Judaism simply felt like home.\n\n"
+
+)
+
+mystory : (
+
+    "\0\s[0]\f[italic,true]Pikuach nefesh\f[italic,default]. "
+    "It's the obligation to value human life above all other laws, "
+    "and the phrase that fundamentally changed me. From the day I read those words onward, some part of me longed "
+    "for the home I did not know I missed.\n\n"
+
+    "Some day, I will be submerged in the mikveh, full of the rainwater that I, now, feel only in small drops. "
+    "And from that moment on, it will be more important than ever to keep on living. Not just a choice, "
+    "but an obligation."
+
+)
+
+mystory : (
+
+    "\0\s[0]But for now, I am here, with you."
+    $( set mystory.end 1 )
+
+)
+
+# A counter for how far you've read
+mystory.pos : 0
+
+mystory.end : 0
+
+# Increment the counter by one, and reset it to zero when all the entries have been read
+mystory.inc : $( if $[ ${mystory.end} != 1 ] $( setstr mystory.pos $[ (${mystory.pos} + 1) % $(size mystory) ] ) )
+
+# Registers the story in the talk entry. When called, increment the counter by one.
+sentence : $( if $[ ${mystory.end} != 1 ] ( $mystory[${mystory.pos}]${mystory.inc} ) else "")
+
+# Here's the hour roll-over event. It's in the 24-hour format. Be aware it doesn't always go off exactly on the hour. If you don't want it, just erase it or comment it.
+# talk.OnHourTimeSignal : $(setstr @minute $(date %M)) "\0\s[0]It's %hour:"${@minute}"."
+
+#--
+# IMPORTANT, DO NOT DELETE
+#--
+# STOP! ! ! Do not write any dialogue past this piece of code! If you do, it won't be called!! 
+# This piece of code calls on a function called "Nonoverlap" which makes sure that none of your Ghost's dialogue repeats before the others are called.
+# You can write as much as you'd like BEFORE THIS POINT. But any dialogue written afterward is *not* added to the Nonoverlap processed version of this entry! It's covered by the 'writeprotect' command.
+# ...Which makes the entry unable to be edited after this point. It's at the *end* of this dictonary for a reason!
+=kis
+Nonoverlap sentence;
+=end

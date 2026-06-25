@@ -1,0 +1,1 @@
+A shell drawn in a simple style.

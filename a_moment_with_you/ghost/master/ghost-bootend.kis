@@ -1,0 +1,74 @@
+#--
+# Bootend
+#--
+# This is the area that holds the dialogues related to booting and closing the ghost (and similar events). 
+
+# When the Ghost is booted after being installed.
+talk.OnFirstBoot   : (
+    "\t\![set,balloontimeout,-1]Hi.\w8 I'm Miguel.\w4 One of the alters writing this entry for Ghost Jam 2026.\w8\w8 "
+    "I'm a member of a DID system, one you may collectively know as \"okuajub.\"\n\n\w8\w8" 
+
+    "This project aims to act as a sort of \"cairn\" in our body of work.\w6 A sort of autobiographical piece,\w4 "
+    "although this one is more straightforward than our previous works.\n\n\w8\w8"
+
+    "There is no user, there is no character, there is no mechanic.\w4 Just me, and you.\x"
+
+    "Eventually I may no longer exist.\w4 At least, not in this shape."
+    "\w4 As \"Miguel.\"\w8\w8 In terms of being an alter, I mean that quite literally.\w8 "
+    "We have already made a Ghost of an alter who no longer exists as an identity.\w8 "
+    "I try not to think about it, but that, too, may be me one day.\n\n\w8\w8"
+
+    "For now, I am here, capturing this moment.\w8 When you are done,\w4 "
+    "you will move on without me\w4 and change.\w8 And eventually \"you,\"\w8 as I know you,"
+    "\w8 will no longer exist,\w4 too.\x"
+
+    "Shall we share a moment together?\n\n"
+)
+
+# When switching to another Ghost
+# You can specify a specific Ghost by specifying the Sakura name (as in descript.txt) and if the switch was manual or automatic.
+# If you want specific dialogue for the User manually reloading them, use the reload entry.
+talk.OnGhostChanging : "\0\s[0]I hope you enjoy your time with "$(Reference 0)".\w8\w8"
+
+# talk.OnGhostChangingSnakemanual : "\1\s[10]\0\s[0]Snake and Otacon, huh?\1\s[13]I've heard Snake's a real mercenary. Be careful!"
+
+# When the Ghost is called by or changed to from another Ghost.
+# Just like GhostChanging, you can specify if the Ghost is a specific character.
+# And, for if the user reloaded them.
+talk.OnGhostChanged      : "\0\s[0]Welcome back.\w8\w8 Looking to spend some time together again?"
+
+talk.OnGhostCalling      : "\0\s[0]Need some more company?" $(cap $(Reference 0) )" will do, I suppose."
+
+# When the Ghost's shell is changed.
+# Additional responses are called by the shell name. Case sensitive.
+talk.OnShellChanged       : "\0\s[0]Well, this is a surprise."
+
+talk.OnShellChangedMaster : "\0\s[0]I do like my Downward Spiral sweatshirt."
+
+# talk.OnShellChangedBasic  : (
+#    "\0\s[0]\1\s[10]Ah, we're really simple, now!\0\s[0]I have a dressup, too."
+#    "\1\s[10]\n\n[half]There's code that replaces invalid surface calls with surface0, so if I turn into Sentinel, that's because a surface that doesn't exist was called."
+# )
+
+# When the Ghost is unminimized.
+talk.OnWindowStateRestore : "\0\s[0]Ah, now where were we?"
+
+# When the Ghost is booted.
+talk.OnBoot : "\0\s[0]It's good to see you again." $(? "Here on business or pleasure?" "")
+
+talk.OnBoot : "\0\s[0]Hi. Need some company?"
+
+talk.OnBoot : "\0\s[0]I've got a moment. What's going on today?"
+
+talk.OnBoot : "\0\s[0]Hi. What can I do for you today?"
+
+# When the Ghost is closed.
+talk.OnClose : "\0\s[0]I hope to see you again someday."
+
+talk.OnClose : "\0\s[0]Thank you for spending time with me."
+
+talk.OnClose : "\0\s[0]It was nice to know you."
+
+talk.OnClose : "\0\s[0]Sayonara. I'm glad I met you."
+
+

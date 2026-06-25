@@ -1,0 +1,133 @@
+#--
+# Menus
+#--
+# Most English Ghosts have a double click menu to perform some function, interact with the Ghost, or do something else specific.
+# Every double-click menu is unique! I've left the Sakura's menu pretty simple, but added a little extra to the Kero so you can see what something unique might look like.
+# Now, the SakuraScript tags can get pretty dense here. It's a little easier to parse if you understand that '\![*]\q' starts every menu option. You can change the first phrase in the brackets to whatever you'd like,
+# If you don't want any menus at all, go back to 'ghost-mouse.kis' and erase the 'MouseDoubleClick0' and 'MouseDoubleClick1' lines. You can then safely erase everything in this file, too.
+
+# You can write any dialogue you want for them to say when you first open the menu here.
+SakuMenuTalk : "\0\s[0]How can I help?", "\0\s[0]What do you need?", "\0\s[0]Take your time."
+
+OnSakuraMenu : (
+    # You can safely ignore this line. It just remembers what dialogue the user saw when changing the talk interval.
+    $( if $[ $(Reference 0) != 1 ] $(setstr MenuDialogue ${SakuMenuTalk}\w4 ) else if $[ $( match ${MenuDialogue} "\_q" ) == -1 ] $(setstr MenuDialogue \_q${MenuDialogue}\_q ) )
+
+    \t\*${MenuDialogue}\_q\![set,autoscroll,disable]
+    \n\n[half]
+    $( if $[ ${mystory.end} != 1 ] (\![*]\q[Continue,OnAITalk] ) else (\![*]\q[Replay,OnResetStory]) )
+    $( if $[ ${lastTalk} && ${mystory.end} != 1 ] (\n\![*]\q[Repeat Last Part,OnLastTalk]) )
+    \n\n[half]
+    \![*]\q[Quit Menu,OnQuit,0]
+    \n\n
+
+    # Talkrate Assignment
+    $(setstr @interval ${talkinterval})
+    $( if $[ ${@interval} == 'Never' ] $(setstr @form "") else if $[ ${@interval} > 59 ] $( setstr @interval $[ ${@interval} / 60 ]; setstr @form minutes ) else $( setstr @form seconds ) )
+    $(if $[${@interval} == 1] $(setstr @form minute))
+
+    # Talkrate Display
+    "\f[italic,true]Talkrate:" ${@interval} ${@form}\n\f[italic,default]
+    \![*]\q[15s,OnAssignTalkRate,15] \![*]\q[30s,OnAssignTalkRate,30] \![*]\q[Never,OnAssignTalkRate,Never]\n\n
+
+    # Retrieves info about the present time
+    $(setstr @weekday $(if $[$(date %w) == 0] "Sun" else if $[$(date %w) == 1] "Mon" else if $[$(date %w) == 2] "Tues" else if $[$(date %w) == 3] "Weds" else if $[$(date %w) == 4] "Thurs" else if $[$(date %w) == 5] "Fri" else if $[$(date %w) == 6] "Sat"))
+    $(setstr @hour $(date %H); setstr @minute $(date %M))
+
+    # Displays the time
+    \f[italic,true]${@weekday}", %month/%day, "${@hour}":"${@minute}\f[italic,default]
+)
+
+OnResetStory : (
+    $( set mystory.pos 0; set mystory.end 0; )
+    ${talk.OnFirstBoot}
+)
+
+OnAssignTalkRate : (
+    $( setstr talkinterval $(Reference 0); set @dialogue $(Reference 1) )
+    "\![raise,OnSakuraMenu,1]"
+)
+
+OnQuit : $(
+    if $[$(Reference 0) == 0] \![close,inputbox,__SYSTEM_ALL_INPUT__]${SakuraQuit}
+    else \![close,inputbox,__SYSTEM_ALL_INPUT__]${KeroQuit}
+)
+
+# This is used for more than just quitting the menu. It's also used when quitting out of creating custom pronouns, so be mindful of that.
+SakuraQuit : "\0\s[0]No worries. Just let me know if you need anything."
+
+# You can ignore this one. Its only purpose is to repeat what the Ghost last said when used, such as the repeat option in the Sakura Menu.
+OnLastTalk : ${lastTalk}
+
+
+
+#--
+# Kero Menu
+#--
+# A Kero's menu is often used for extra features or information not provided by the Sakura.
+# If you don't have a Kero, you can leave this alone or remove it. 
+
+KeroMenuTalk : "\1\s[15]What's up?","\1\s[15]What can I do for you, "${username}"?"
+
+KeroQuit : "\1\s[10]Thanks for checking in!", "\1\s[16]Talk to you later!"
+
+OnKeroMenu : (
+    \1\t\*\b2${KeroMenuTalk}\w4\_q\![set,autoscroll,disable]
+    \n\n[half]
+    \![*]\q[Tell me about Yourselves,OnIntroduceSelf]
+    # 'devmode' is an entry to engage development mode. To engage it, put '$(setstr devmode 1)' in the script input.
+    $(if $[${devmode} == 1] $(echo \n\n[half]\![*]\q[Debug Menu,OnDebugMenu]))
+    \n\n[half]
+    \![*]\q[Quit Menu,OnQuit,1]
+)
+
+OnIntroduceSelf : (
+    "\1\t\*\s[10]\b2Well sure! "
+    "\1\s[10]Sentinel and I were brought out here to help you learn about Kawari, and making Ghosts. This is kind of a part-time job for us at the moment.\w8\n"
+    "I'm CHIPtest. All capital 'CHIP', lowercase 'test'. But most people just call me Chip.\w8\w4 "
+    "\1\s[15]I'm a computer programmer, and I really like Ukagaka! I also enjoy playing rhythm games and learning Japanese!\w8\w4 "
+    "\1\s[16]And, the tough guy over there is my romantic partner, Sentinel.\w8\w4\n\n[half]"
+
+    "\0\s[0]Hey.\w8\w8\n\n[half]"
+
+    "\1\s[10]He's more of the outdoorsy type, and tends to take a more reserved role social situations. \w8\w8"
+    "\1\s[15]We met at work, and honestly I didn't even notice that he wasn't an outgoing person. I just kept coming back to talk to him, oblivious.\w8\n\n[half]"
+
+    "\0\s[0]It's not like you were bothering me.\w8\w8\n\n[half]"
+
+    "\1\s[12]Oh, I hope I didn't imply that you were!- Or that I was- I mean...\w2\n\n[half]"
+
+    "\0\s[0]That \w3is something I always liked about you. Heart on your sleeve type."
+
+    "\1\s[11]Well... \w4\s[15]Thanks.\w8 "
+    \n\n[half]
+    \![*]\q[Back,OnKeroMenu]
+)
+
+# Having a debug menu can be helpful as you can hide it from the user as needed.
+OnDebugMenu : (
+    "\1\t\*\b2\s[12]\b2Uh oh, something go wrong? This menu's here to handle hold debugging functions.\s[10] Alright. Here's the debug options.\n\n[half]"\w4\_q\![set,autoscroll,disable]
+    \![*]\q[Show All Saved Entries,OnShowData]
+    \n
+    \![*]\q[Test Variable,OnTestVariable]
+    \n
+    \n[half]
+    \![*]\q[Open Kosui Debugger,OnOpenKosui]
+    \n\n[half]
+    \![*]\q[Quit Menu,OnQuit,1]
+)
+
+# Shows the current user data. Note: When more than 1 value is saved to one entry, it will randomly pick from said entry, as any entry call would.
+OnShowData : $(
+    foreach @entries savedataParam $( echo "\b2"${@entries}": "; echo ${${@entries}}"\n" )
+)
+
+# This entry can be used to test code on demand.
+OnTestVariable : (
+    "\1\s[10]Testing!\n\n[half]"
+)
+
+# This won't work if you don't have Kosui in your ghost\master folder.
+OnOpenKosui : (
+    "\1\s[10]\![open,file,kosui.exe]Sure thing. Kosui, coming up."
+)

@@ -1,13 +1,13 @@
 charset,OSNative
 file,developer_options.txt82fa04a65a05b04de8c6c5935fa05e5csize=221date=2024-04-28T12:05:52
 file,install.txte9bdf42fef0ff3dca1771f5dedf547b9size=348date=2026-06-19T19:33:28
-file,readme.txtbc6d458bd98f0b0f676b9921e557e136size=88date=2026-06-25T02:55:30
+file,readme.txt3bc18edac160483879b481dc105fdfdesize=138date=2026-06-25T03:19:43
 file,thumbnail.pnaf74c664f1f18b53f5a76fa14d814dd42size=1846date=2026-06-19T20:25:24
 file,thumbnail.pngc88f744eeab6acad452af053883ee1f7size=2347date=2026-06-19T19:29:09
 file,ghost/master/descript.txt6e21a7705d4687935f5b742512f17cc6size=1034date=2026-06-25T02:47:48
 file,ghost/master/ghost-aitalk.kisd8751067fadbac8334f3ec7533b5e6d9size=7297date=2026-06-25T02:34:48
-file,ghost/master/ghost-bootend.kis9a56e1c3d03eaab5eed6b1167faea749size=3341date=2026-06-25T00:38:44
-file,ghost/master/ghost-etc.kis8390b7fb17e2b2d1ac2a45462643897fsize=2460date=2026-06-25T00:53:31
+file,ghost/master/ghost-bootend.kis37b34dbbd641b490397c57e35eca2819size=3348date=2026-06-25T03:18:05
+file,ghost/master/ghost-etc.kis81d8a725db63a244da5a88e2b69673d5size=2464date=2026-06-25T03:18:56
 file,ghost/master/ghost-menu.kis96c792a9066766e69a8b07ef0861c6a6size=6225date=2026-06-25T02:20:35
 file,ghost/master/ghost-mouse.kis7d82f162b35e7cf49218729d889738d6size=1561date=2026-06-23T23:21:01
 file,ghost/master/ghost-resource.kisaa9f12ed4225a718a4620a25abc38eccsize=1546date=2026-06-25T02:50:09
@@ -20,7 +20,7 @@ file,ghost/master/dict/dict-event.kis22ad087d983ce328fe8a04be3002d213size=1513
 file,ghost/master/dict/dict-functions.kis05e615d67f4699da715ba68e889dbabesize=4066date=2024-04-28T12:05:52
 file,ghost/master/dict/dict-menu.kis41d4583aa06af6d84de65a1bbad29666size=11207date=2026-06-23T23:22:37
 file,ghost/master/dict/dict-mouse.kis88f9b15a2ac3fc0b6813acd838ab73b1size=1163date=2026-06-19T19:58:41
-file,shell/master/descript.txt8bf6c3d5a76f272aa6800e9fa62a29b7size=1612date=2026-06-25T02:52:14
+file,shell/master/descript.txt8bf6c3d5a76f272aa6800e9fa62a29b7size=1612date=2026-06-25T03:03:27
 file,shell/master/menu_background.pngbbb19243d92d3d9d610a0c48001e98f8size=3103date=2026-06-23T23:47:41
 file,shell/master/menu_foreground.pngffea479ae717f93898efb65bb7c229desize=5478date=2026-06-23T23:49:02
 file,shell/master/menu_sidebar.png94c7dc0587f910b8d2c5905c7e91a824size=8960date=2026-06-23T23:50:10

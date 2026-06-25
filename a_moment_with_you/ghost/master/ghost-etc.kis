@@ -12,11 +12,11 @@
 
 # These dialogues occur for Network updates, where your Ghost finds update files from the web.
 # Reference 0 is the name of your Ghost. You don't have to use it, though.
-talk.OnUpdateBegin    : "\0\s[0]Seems like my story might not be over yet."
+talk.OnUpdateBegin    : "\0\s[0]Seems like my story might not be done yet."
 # Reference 0 is the number of new files.
 talk.OnUpdateReady    : "\0\s[0]"$(Reference 0)" new tranmissions."
 # On successful update.
-talk.OnUpdateComplete : "\0\s[0]You keep telling that story, over and over, until it finally feels over."
+talk.OnUpdateComplete : "\0\s[0]You keep telling that story, over and over, until it finally feels finished."
 # When the Ghost is up to date
 talk.OnUpdateNone     : "\0\s[0]Alas, I stay frozen in time."
 # Reference 0 is the reason for failure, such as '404' or 'md5 mismatch'.

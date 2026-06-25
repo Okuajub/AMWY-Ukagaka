@@ -5,7 +5,7 @@
 
 # When the Ghost is booted after being installed.
 talk.OnFirstBoot   : (
-    "\t\![set,balloontimeout,-1]Hi.\w8 I'm Miguel.\w4 One of the alters writing this entry for Ghost Jam 2026.\w8\w8 "
+    "\t\![set,balloontimeout,-1]\0\s[0]Hi.\w8 I'm Miguel.\w4 One of the alters writing this entry for Ghost Jam 2026.\w8\w8 "
     "I'm a member of a DID system, one you may collectively know as \"okuajub.\"\n\n\w8\w8" 
 
     "This project aims to act as a sort of \"cairn\" in our body of work.\w6 A sort of autobiographical piece,\w4 "

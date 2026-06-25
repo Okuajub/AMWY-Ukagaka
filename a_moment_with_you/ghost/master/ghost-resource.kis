@@ -7,7 +7,7 @@
 #-- Network Update URL
 # This is the link you'll use to update your Ghost. Don't forget to change this in descript.txt as well!
 # If you are in devmode, the Ghost will automatically check a dummy URL instead.
-homeurl : "https://dummy.url/"
+homeurl : "https://raw.githubusercontent.com/Okuajub/AMWY-Ukagaka/main/a_moment_with_you/"
 
 #--
 # Recommended Sites
@@ -26,18 +26,11 @@ resource.sakura.portalsites : $(urllist
 )
 
 resource.sakura.recommendsites : $(urllist
-	"Kawari Landing Page (JP)"
-	"https://kawari.github.io/"
+	"My Jewish Learning"
+	"https://www.myjewishlearning.com/"
 	"-" 
-	"Kawari Documentation (EN)"
-	"https://okuajub-netspace.neocities.org/Kawari/"
-	"-"
-	"-" "-" "-"
-	"SakuraScript Documentation (EN)"
-	"https://ukagakadreamteam.github.io/ukadoc/manual/list_sakura_script.html"
-	"-"
-	"SHIORI Event Documentation (EN)"
-	"https://ukagakadreamteam.github.io/ukadoc/manual/list_shiori_event.html"
+	"Sefaria (Jewish Texts)"
+	"https://www.sefaria.org/"
 	"-"
 )
 

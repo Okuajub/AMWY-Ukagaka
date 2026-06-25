@@ -22,10 +22,4 @@ load ghost-aitalk.kis;
 load ghost-menu.kis;
 load ghost-etc.kis;
 
-# Logs error/behavior information and event information.
-loglevel error warning info baseevents;
-
-# Records said logs in 'kawari.log'.
-logfile kawari.log;
-
 =end

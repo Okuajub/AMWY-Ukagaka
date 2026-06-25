@@ -9,7 +9,7 @@ type,shell
 
 name,Master
 craftman,Okuajub
-craftmanurl,https://okuajub-netspace.neocities.org
+craftmanurl,https://okuajub-netspace.neocities.org/
 
 //--Use_self_alpha
 

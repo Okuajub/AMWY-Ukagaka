@@ -1,0 +1,1 @@
+A small autobiographical entry for Ghost Jam 2026.

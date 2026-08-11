@@ -1,0 +1,1 @@
+Original Ghost Jam 2026 shell (albeit slightly updated to match current appearance)

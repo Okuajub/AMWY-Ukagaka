@@ -8,10 +8,10 @@
 
 mystory : (
 
-    "\0\s[0]I recently moved across the country. About 800 miles, actually. "
-    "From the Midwest, to the Southwest. United States. "
-    "I'd been to the Southwest before: Texas; Arizona; a brief stay in Roswell, New Mexico. "
-    "That's a whole different beast to living there, however.\n\n"
+    "\0\s[0]I had recently moved across the country.\w4 About 800 miles, actually. "
+    "From the Midwest, to the Southwest. United States.\w8 "
+    "I'd been to the Southwest before: Texas; Arizona; a brief stay in Roswell, New Mexico.\w8 "
+    "That's a whole different beast to living there, however.\w8\w8\n\n"
 
     "In February 2026, I arrived at my new home, and unloaded my things. "
     "Well, haha, not before accidentally parking in the wrong house's driveway."
@@ -19,11 +19,11 @@ mystory : (
 )
 
 mystory : (
-    "\0\s[0]I was a total mess when I got here. "
-    "My housemates were two friends I'd known for awhile, and also married to each other. "
+    "\0\s[0]I was a total mess when I got there.\w4 "
+    "My housemates were two friends I'd known for awhile, and also married to each other.\w4 "
     "It was a big adjustment for all of us; "
-    "they had a housemate before me but she was reclusive and didn't talk to them much. "
-    "Meanwhile, I was moving in with people I wasn't related to for the first time.\n\n"
+    "they had a housemate before me but she was reclusive and didn't talk to them much.\w4 "
+    "Meanwhile, I was moving in with people I wasn't related to for the first time.\w4\n\n"
 
     "My PTSD was not happy with this. "
     "My housemates, too, were struggling with having their routines all out of whack. "
@@ -33,54 +33,54 @@ mystory : (
 )
 
 mystory : (
-    "\0\s[0]It was a chaotic first couple of months. And a lot of learning on my end. "
-    "But it was also a kind of growth that I had not experienced in a long time. "
+    "\0\s[0]It was a chaotic couple of months. And a lot of learning on my end.\w4 "
+    "But it was also a kind of growth that I had not experienced in a long time.\w4 "
     "Not for lack of trying; I was root-bound and needed to be replanted in a bigger pot.\n\n"
 
     "I was also made aware that I was a lot more disabled than I thought I was. "
-    "I already knew I was disabled and that it was getting worse, "
+    "I already knew I was disabled and that it was getting worse,\w4 "
     "but my friends really started putting it into perspective for me. "
-    "They helped me get on food stamps and government health benefits, since working again could actually kill me. "
+    "They helped me get on food stamps and government health benefits, since working again could actually kill me with the state I was in. "
 
 )
 
 mystory : (
 
     "\0\s[0]As my new routine was starting to get settled, and my brain started to feel like it was coming back together, "
-    "the universe threw a new wrench into my plans. My fiance wanted to break up. "
-    "About three days before he was going to start sharing a bed with me. "
+    "the universe threw a new wrench into my plans.\w8 My fiance wanted to break up.\w8 "
+    "About three days before he was going to start sharing a bed with me.\w9\w9 "
     "A lot of hidden feelings came out, and it felt like my whole life was shattering again.\n\n"
 
-    "Because I didn't just lose my fiance. "
-    "I lost my best friend, too. We used to be close. So close that when I changed my legal name, "
+    "Because I hadn't just lost my fiance. "
+    "I lost my best friend, too.\w8 We used to be close. So close that when I changed my legal name, "
     "I made my last name a tribute to him. And all that we had built over four years had slowly fallen apart."
 
 )
 
 mystory : (
 
-    "\0\s[0]The world keeps on turning. "
+    "\0\s[0]The world keeps on turning.\_w[1000] "
     "It felt extremely odd at first, "
-    "that my life as I knew it could change so quickly and yet I still stood there, alive. "
-    "That in one moment- the result of a series of choices- my future could change so entirely.\n\n"
+    "that my life as I knew it could change so quickly and yet I still stood there, alive.\w8\w8 "
+    "That in one moment- the result of a series of choices- my future could change so entirely.\w8\n\n"
 
-    "It felt like half of me had stood up and walked away. "
-    "That even the footprints he left in the sand had disappeared into the waves. "
+    "It felt like half of me had stood up and walked away.\w8 "
+    "That even the footprints he left in the sand had disappeared into the waves.\w4 "
     "I was contextless. The ways I had changed and shaped myself for him suddenly made no sense."
 
 )
 
 mystory : (
 
-    "\0\s[0]I was completely and utterly lost. Frankly, I still am. "
+    "\0\s[0]I was completely and utterly lost. Frankly, I still am.\w8 "
     "It's so strange, learning how to just be myself again. "
     "What I'm like when not trying to metamorphose, to liquefy my self; "
     "what I'm like when I stop trying to fight the kind of animal I am. "
-    "To stop and reflect, and ask myself: who do I want to be?\n\n"
+    "To stop and reflect, and ask myself: who do I want to be?\w8\w8\n\n"
 
-    "I cycled through a lot of options. "
-    "If I just managed to change myself in the right way, I could make him love me again. "
-    "If I just killed myself, then I'd fix a lifetime of fucking things up; both past, present and future. "
+    "I cycled through a lot of options.\w4\n"
+    "If I just managed to change myself in the right way, I could make him love me again.\w4\n"
+    "If I just killed myself, then I'd fix a lifetime of fucking things up; both past, present and future.\w4\n"
     "If I rotted away and didn't do anything, that was better than trying and failing."
 
 )
@@ -101,39 +101,39 @@ mystory : (
 
 mystory : (
 
-    "\0\s[0]I know that deciding to live is the harder option. "
-    "That, by choosing to live, I am welcoming chaos into my future. "
-    "But there is something that drives me into the unknown. "
-    "That instinctual arrogance to persevere, "
+    "\0\s[0]I know that deciding to live is the harder option.\w8 "
+    "That, by choosing to live, I am welcoming chaos into my future.\w8 "
+    "But there is something that drives me into the unknown.\w4 "
+    "That instinctual arrogance to persevere,\w4 "
     "even as the world at large continues on with no care as to your survival.\n\n"
 
-    "I cannot stop my flow of time and live to tell the tale. "
-    "I looked it in the eye, and in my deepest sorrow I almost tried. "
+    "I cannot stop my flow of time and live to tell the tale.\w4 "
+    "I looked it in the eye, and in my deepest sorrow I almost tried.\w8 "
     "But I am so glad that I didn't. "
 
 )
 
 mystory : (
 
-    "\0\s[0]It's the beginning of Monsoon season, right now. Inbetween blazing hot afternoons and cloudless nights,"
+    "\0\s[0]It's the beginning of Monsoon season, right now. Inbetween blazing hot afternoons and cloudless nights, "
     "heavy rains and flash floods wash through the desert.\w8 I often enjoy sitting outside while it rains. "
-    "Sometimes I prefer the shelter of the awning, but I often try to step into the pelting tears. "
+    "Sometimes I prefer the shelter of the awning, but I often step into the pelting tears.\w4 "
     "Feeling them on my face, on my skin. Staring up at the gray sky.\n\n"
 
-    "As I heal, I find myself in new company. Seeking structure, community, and something else. "
-    "It had been in my plans for years to convert to Judaism. That was one thing I kept returning to. t"
+    "As I heal, I find myself in new company. Seeking structure, community, and something else.\w4 "
+    "It had been in my plans for years to convert to Judaism. That was one thing I kept returning to. "
     "Though I dabbled in other practices, Judaism simply felt like home.\n\n"
 
 )
 
 mystory : (
 
-    "\0\s[0]\f[italic,true]Pikuach nefesh\f[italic,default]. "
+    "\0\s[0]\f[italic,true]Pikuach nefesh\f[italic,default].\w8 "
     "It's the obligation to value human life above all other laws, "
-    "and the phrase that fundamentally changed me. From the day I read those words onward, some part of me longed "
-    "for the home I did not know I missed.\n\n"
+    "and the phrase that fundamentally changed me.\w8 From the day I read those words onward, some part of me longed "
+    "for the home I did not know I missed.\w8\n\n"
 
-    "Some day, I will be submerged in the mikveh, full of the rainwater that I, now, feel only in small drops. "
+    "Some day, I will be submerged in the mikveh, full of the rainwater that I, now, feel only in small drops.\w4 "
     "And from that moment on, it will be more important than ever to keep on living. Not just a choice, "
     "but an obligation."
 

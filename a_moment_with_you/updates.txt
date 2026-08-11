@@ -1,7 +1,7 @@
 charset,OSNative
 file,developer_options.txt82fa04a65a05b04de8c6c5935fa05e5csize=221date=2024-04-28T13:05:52
 file,install.txte9bdf42fef0ff3dca1771f5dedf547b9size=348date=2026-06-19T20:33:28
-file,readme.txtbc6d458bd98f0b0f676b9921e557e136size=88date=2026-06-25T03:55:30
+file,readme.txtdc56cb0c9540140b576ee922bff4cc5bsize=134date=2026-08-11T14:32:14
 file,thumbnail.pnaf74c664f1f18b53f5a76fa14d814dd42size=1846date=2026-06-19T21:25:24
 file,thumbnail.pngc88f744eeab6acad452af053883ee1f7size=2347date=2026-06-19T20:29:09
 file,ghost/master/descript.txt6e21a7705d4687935f5b742512f17cc6size=1034date=2026-06-25T03:47:48
